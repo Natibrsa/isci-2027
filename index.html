@@ -379,6 +379,46 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 .ng i{font-style:normal;display:grid;place-items:center;aspect-ratio:1;font-size:15px;color:var(--mut)}
 .ng i.on{background:var(--hd);color:#fff;font-weight:500;transform:scale(.6);opacity:0;transition:transform .5s cubic-bezier(.2,.7,.2,1) var(--d),opacity .5s var(--d)}
 .nov.in .ng i.on{transform:none;opacity:1}
+
+.pano .cap{color:#cfdce6}
+.pnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.25)}
+.pnums div{padding:28px 28px 0 0}.pnums div+div{border-left:1px solid rgba(255,255,255,.2);padding-left:28px}
+.pnums b{display:block;font:300 clamp(48px,6.4vw,96px)/1 var(--disp);letter-spacing:-.045em;color:#fff;white-space:nowrap}
+.pnums span{display:block;margin-top:12px;color:#cfdce6;font-size:16px}
+.donut{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:40px;align-items:center}
+.donut svg{width:100%;height:auto;transform:rotate(-90deg)}
+.donut circle{fill:none;stroke-width:34;transition:stroke-dasharray 1.4s cubic-bezier(.2,.7,.2,1)}
+.donut .lgd b{font-size:clamp(30px,3vw,42px)}
+.rbars{display:grid;gap:18px}
+.rbar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4em;gap:18px;align-items:center}
+.rbar>span{font:500 16px var(--disp);color:var(--hd)}
+.rbar .tr{display:flex;height:34px;gap:2px}
+.rbar .tr i{display:block;height:100%}
+.rbar .tr{transform-origin:left;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.rbars.in .rbar .tr{transform:none}
+.rbar:nth-child(2) .tr{transition-delay:.1s}.rbar:nth-child(3) .tr{transition-delay:.2s}.rbar:nth-child(4) .tr{transition-delay:.3s}.rbar:nth-child(5) .tr{transition-delay:.4s}
+.rbar .tr i em{font-style:normal;font-size:12.5px;color:#fff;padding-left:8px;line-height:34px;white-space:nowrap;overflow:hidden;display:block}
+.rbar b{font:300 24px var(--disp);color:var(--hd);text-align:right;font-variant-numeric:tabular-nums}
+.lgd.row3{grid-template-columns:repeat(3,minmax(0,max-content));gap:12px 40px;margin-top:24px}
+.lgd.row3 li{align-items:center}.lgd.row3 li i{margin-top:0;grid-row:auto}
+.rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.ring{text-align:center}
+.ring .rw{position:relative;width:min(180px,100%);margin:0 auto 12px}.ring svg{width:100%;height:auto;display:block;transform:rotate(-90deg)}
+.ring .bg{fill:none;stroke:#dbe4ea;stroke-width:12}
+.ring .fg{fill:none;stroke:var(--hd);stroke-width:12;stroke-linecap:butt;stroke-dasharray:0 999;transition:stroke-dasharray 1.4s cubic-bezier(.2,.7,.2,1) var(--d)}
+.ring .v{position:absolute;inset:0;display:grid;place-items:center;font:300 clamp(28px,3.4vw,44px)/1 var(--disp);color:var(--hd);letter-spacing:-.03em}
+.ring p{font-size:15px;color:var(--mut);max-width:none}
+.uti .ub{display:flex;height:84px;gap:3px;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}.uti.in .ub{transform:none}
+.uti .ub i{display:flex;align-items:flex-end;padding:12px 14px;color:#fff;font-style:normal}
+.uti .ub i:first-child{background:var(--hd)}.uti .ub i:last-child{background:#7fa6bf}
+.uti span{font-size:14px;white-space:nowrap}
+.per{margin-top:36px;display:grid;gap:14px}
+.per .pr{display:grid;grid-template-columns:7em minmax(0,1fr) 3.4em;gap:16px;align-items:center;font-variant-numeric:tabular-nums}
+.per .pr span{font-size:15px;color:var(--mut)}.per .pr b{font:400 18px var(--disp);color:var(--hd);text-align:right}
+.per .tr{height:10px;background:#e6edf2}.per .fl{height:100%;background:var(--hd);transform-origin:left;transform:scaleX(0);transition:transform 1s ease var(--d)}
+.per.in .fl{transform:none}
+.per .hd2{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+@media(max-width:860px){.pnums{grid-template-columns:minmax(0,1fr)}.pnums div,.pnums div+div{border-left:0;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.2)}.donut{grid-template-columns:minmax(0,1fr)}.donut svg{max-width:240px}.rings{grid-template-columns:repeat(2,minmax(0,1fr))}.rbar{grid-template-columns:6.5em minmax(0,1fr) 3.2em;gap:10px}.rbar .tr i em{display:none}.lgd.row3{grid-template-columns:minmax(0,1fr)}.uti span{font-size:12px;white-space:normal}}
 </style>
 </head>
 <body>
@@ -457,6 +497,37 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
       <div><b>49</b><span>notícias em 2023</span></div>
       <div><b>309.606</b><span>leitos SUS a proteger</span></div>
       <div><b>~1.100</b><span>incêndios/ano nos EUA</span></div>
+    </div>
+  </div></div>
+  <div class="sec dark pano"><div class="w">
+    <div class="split hd"><div><div class="ix">Panorama · Brasil</div><h2>Os hospitais<br>do Brasil</h2></div><p class="cap" style="margin-top:0">O tamanho do que o projeto quer proteger: milhares de prédios que não fecham, com pacientes que dependem de equipe para sair.</p></div>
+    <div class="pnums">
+      <div class="rv"><b data-n="6547">6.547</b><span>hospitais gerais e especializados em funcionamento</span></div>
+      <div class="rv" style="--d:120ms"><b data-n="459856">459.856</b><span>leitos de internação</span></div>
+      <div class="rv" style="--d:240ms"><b data-n="73160">73.160</b><span>leitos de UTI</span></div>
+    </div>
+    <p class="small" style="margin-top:20px">CNES, dados abertos do Ministério da Saúde, base publicada em jun. 2025 (hospitais); CNES set. 2024, via Observatório Hospitalar Fiocruz (leitos); Amib, 2024 (UTI).</p>
+  </div></div>
+  <div class="sec soft"><div class="w chart2" style="align-items:center">
+    <div><div class="ix">Quem mantém</div><h2>Públicos e<br>privados</h2><p class="mut cap">Quatro em cada dez hospitais são públicos. Os filantrópicos e demais entidades sem fins lucrativos somam mais de um quarto.</p><p class="small src1">CNES, natureza jurídica do estabelecimento, jun. 2025</p></div>
+    <div class="donut rv"><svg viewBox="0 0 220 220" id="dn" role="img" aria-label="Hospitais por natureza: públicos 2.721, privados com fins lucrativos 2.011, sem fins lucrativos 1.815"></svg><ul class="lgd" id="dnl"></ul></div>
+  </div></div>
+  <div class="sec"><div class="w">
+    <div class="split hd"><div><div class="ix">Onde estão</div><h2>Hospitais<br>por região</h2></div><p>No Nordeste e no Norte, a maioria é pública. No Sul e no Sudeste, predominam os hospitais privados e filantrópicos.</p></div>
+    <div class="rbars" id="rb"></div>
+    <ul class="lgd row3" id="rbl"></ul>
+    <p class="small" style="margin-top:20px">Hospitais gerais e especializados ativos, por região e natureza jurídica. CNES, jun. 2025.</p>
+  </div></div>
+  <div class="sec soft"><div class="w">
+    <div class="split hd"><div><div class="ix">O que funciona dentro</div><h2>Risco que<br>não dorme</h2></div><p>Quase todos operam 24 horas e têm centro cirúrgico. Quase metade cuida de recém-nascidos.</p></div>
+    <div class="rings" id="rg"></div>
+    <p class="small" style="margin-top:20px">Percentual dos 6.547 hospitais com cada serviço. CNES, jun. 2025.</p>
+  </div></div>
+  <div class="sec"><div class="w chart2">
+    <div><div class="ix">Terapia intensiva</div><h2>Leitos<br>de UTI</h2><p class="mut cap">73.160 leitos em 2024, 52% a mais que em 2014. São os pacientes mais difíceis de deslocar num incêndio.</p><p class="small src1">Amib, A Medicina Intensiva no Brasil, 2024, via Agência Brasil</p></div>
+    <div>
+      <div class="uti rv"><div class="ub"><i style="flex:37820"><span>SUS · 37.820</span></i><i style="flex:35340"><span>Saúde suplementar · 35.340</span></i></div></div>
+      <div class="per rv" id="per"></div>
     </div>
   </div></div>
   <div class="sec soft"><div class="w">
@@ -755,7 +826,7 @@ const hi=r=>{sel=sel===r?null:r;for(const p of $('map').querySelectorAll('path')
 $('reg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)hi(b.dataset.r)});
 $('map').addEventListener('click',e=>{const p=e.target.closest('path');if(p)hi(p.dataset.r)});
 
-const S=[['Oficial','Anvisa e OPAS. Segurança contra incêndio em estabelecimentos assistenciais de saúde, 2014','https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/1564/1/ANVISA_Seguran%c3%a7a%20contra%20inc%c3%aandio%20em%20estabelecimentos%20assistenciais%20de%20sa%c3%bade_1ed_2014.pdf'],['Oficial','OMS. Hospital Safety Index, 2ª edição','https://www.who.int/publications/i/item/9789241548984'],['Oficial','Anvisa. RDC nº 50/2002','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/res0050_21_02_2002.html'],['Oficial','MTE. NR-23, Proteção contra incêndios','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-23-atualizada-2022.pdf'],['Oficial','Anvisa. RDC nº 36/2013, segurança do paciente','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html'],['Oficial','CNES/Ministério da Saúde, compilado pelo CFM. Leitos SUS por região 2010–2023','https://portal.cfm.org.br/wp-content/uploads/2024/04/Leitos-SUS-por-regiao-2010-a-2023.pdf'],['Oficial','USFA/FEMA. Hospital fires, 2012–2014','https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-hospital.html'],['Oficial','FDA. Preventing Surgical Fires, 2012','https://fda.gov/media/83903/download'],['Oficial','NHS Wales SES. Fire statistics report 2023','https://nwssp.nhs.wales/ourservices/specialist-estates-services/specialist-estates-services-documents/specialist-estates-services-notifications-sesns/sesn-24-07-nhs-estate-in-wales-fire-statistics-report-fire-incidents-and-unwanted-fire-signals-2023/'],['Oficial','OPAS/OMS. Safe Hospitals','https://www.paho.org/en/health-emergencies/safe-hospitals'],['Setorial','Instituto Sprinkler Brasil. Notícias de incêndios em hospitais crescem 16,9% em 2023','https://legismap.com.br/conteudos/artigos-e-noticias/noticias-de-incendios-em-hospitais-crescem-16-9-em-2023'],['Setorial','Instituto Sprinkler Brasil. Estatísticas 2012–2025','https://sprinklerbrasil.org.br/estatisticas/'],['Setorial','Firek. ISCI, edições anteriores','https://firek.com.br/isci/'],['Setorial','Firek. Canal no YouTube (@firek_seguranca)','https://www.youtube.com/@firek_seguranca'],['Imprensa','Agência Brasil. Incêndio no Hospital Badim, 2019','https://agenciabrasil.ebc.com.br/geral/noticia/2019-10/morre-20a-vitima-do-incendio-no-hospital-badim-no-rio'],['Imprensa','Agência Brasil. Incêndio no Hospital Federal de Bonsucesso, 2020','https://agenciabrasil.ebc.com.br/geral/noticia/2020-10/incendio-atinge-hospital-federal-de-bonsucesso-no-rio'],['Imprensa','CNN Brasil. Sobe para 12 o número de vítimas depois do incêndio no HFB, 2020','https://www.cnnbrasil.com.br/nacional/sobe-para-12-o-numero-de-vitimas-depois-do-incendio-do-hfb/'],['Imprensa','Al Jazeera. Romania: fire at coronavirus intensive care unit kills 10, 2020','https://www.aljazeera.com/news/2020/11/14/romania-10-die-in-fire-at-coronavirus-intensive-care-unit'],['Imprensa','Asharq Al-Awsat. Iraq Interior Ministry: 82 killed in Baghdad hospital fire, 2021','https://english.aawsat.com/home/article/2938221/iraq-interior-ministry-82-killed-baghdad-hospital-fire'],['Imprensa','NPR. India hospital fire kills 10 newborn babies, 2024','https://www.npr.org/2024/11/16/nx-s1-5193814/india-hospital-fire-kills-10-newborn-babies'],...[['Tasha Kostyuk','Pk-KuizxQv8'],['Hush Naidoo Jade Photography','ZCO_5Y29s8k'],['Marcel Scholte','LPurJnihmQI'],['Irshad Pathan','3EIraOmufG4'],['National Cancer Institute','1c8sj2IO2I4'],['Valentin Lacoste','KsLbHArxEuU'],['Jakub Żerdzicki','rc2k3SGI2s8']].map(([n,u])=>['Foto',`${n} / Unsplash`,`https://unsplash.com/photos/${u}`])];
+const S=[['Oficial','Ministério da Saúde. CNES, dados abertos de estabelecimentos (base publicada em junho de 2025)','https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos.zip'],['Oficial','Fiocruz, Observatório Hospitalar. Análise dos registros do CNES, set. 2024','https://observatoriohospitalar.fiocruz.br/debates-e-opinioes/analise-dos-registros-do-cadastro-nacional-de-estabelecimento-cnes'],['Setorial','Amib. A Medicina Intensiva no Brasil, 2024, via Agência Brasil','https://agenciabrasil.ebc.com.br/saude/noticia/2024-11/leitos-de-uti-crescem-52-em-10-anos-distribuicao-e-desigual'],['Oficial','Anvisa e OPAS. Segurança contra incêndio em estabelecimentos assistenciais de saúde, 2014','https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/1564/1/ANVISA_Seguran%c3%a7a%20contra%20inc%c3%aandio%20em%20estabelecimentos%20assistenciais%20de%20sa%c3%bade_1ed_2014.pdf'],['Oficial','OMS. Hospital Safety Index, 2ª edição','https://www.who.int/publications/i/item/9789241548984'],['Oficial','Anvisa. RDC nº 50/2002','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/res0050_21_02_2002.html'],['Oficial','MTE. NR-23, Proteção contra incêndios','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-23-atualizada-2022.pdf'],['Oficial','Anvisa. RDC nº 36/2013, segurança do paciente','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html'],['Oficial','CNES/Ministério da Saúde, compilado pelo CFM. Leitos SUS por região 2010–2023','https://portal.cfm.org.br/wp-content/uploads/2024/04/Leitos-SUS-por-regiao-2010-a-2023.pdf'],['Oficial','USFA/FEMA. Hospital fires, 2012–2014','https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-hospital.html'],['Oficial','FDA. Preventing Surgical Fires, 2012','https://fda.gov/media/83903/download'],['Oficial','NHS Wales SES. Fire statistics report 2023','https://nwssp.nhs.wales/ourservices/specialist-estates-services/specialist-estates-services-documents/specialist-estates-services-notifications-sesns/sesn-24-07-nhs-estate-in-wales-fire-statistics-report-fire-incidents-and-unwanted-fire-signals-2023/'],['Oficial','OPAS/OMS. Safe Hospitals','https://www.paho.org/en/health-emergencies/safe-hospitals'],['Setorial','Instituto Sprinkler Brasil. Notícias de incêndios em hospitais crescem 16,9% em 2023','https://legismap.com.br/conteudos/artigos-e-noticias/noticias-de-incendios-em-hospitais-crescem-16-9-em-2023'],['Setorial','Instituto Sprinkler Brasil. Estatísticas 2012–2025','https://sprinklerbrasil.org.br/estatisticas/'],['Setorial','Firek. ISCI, edições anteriores','https://firek.com.br/isci/'],['Setorial','Firek. Canal no YouTube (@firek_seguranca)','https://www.youtube.com/@firek_seguranca'],['Imprensa','Agência Brasil. Incêndio no Hospital Badim, 2019','https://agenciabrasil.ebc.com.br/geral/noticia/2019-10/morre-20a-vitima-do-incendio-no-hospital-badim-no-rio'],['Imprensa','Agência Brasil. Incêndio no Hospital Federal de Bonsucesso, 2020','https://agenciabrasil.ebc.com.br/geral/noticia/2020-10/incendio-atinge-hospital-federal-de-bonsucesso-no-rio'],['Imprensa','CNN Brasil. Sobe para 12 o número de vítimas depois do incêndio no HFB, 2020','https://www.cnnbrasil.com.br/nacional/sobe-para-12-o-numero-de-vitimas-depois-do-incendio-do-hfb/'],['Imprensa','Al Jazeera. Romania: fire at coronavirus intensive care unit kills 10, 2020','https://www.aljazeera.com/news/2020/11/14/romania-10-die-in-fire-at-coronavirus-intensive-care-unit'],['Imprensa','Asharq Al-Awsat. Iraq Interior Ministry: 82 killed in Baghdad hospital fire, 2021','https://english.aawsat.com/home/article/2938221/iraq-interior-ministry-82-killed-baghdad-hospital-fire'],['Imprensa','NPR. India hospital fire kills 10 newborn babies, 2024','https://www.npr.org/2024/11/16/nx-s1-5193814/india-hospital-fire-kills-10-newborn-babies'],...[['Tasha Kostyuk','Pk-KuizxQv8'],['Hush Naidoo Jade Photography','ZCO_5Y29s8k'],['Marcel Scholte','LPurJnihmQI'],['Irshad Pathan','3EIraOmufG4'],['National Cancer Institute','1c8sj2IO2I4'],['Valentin Lacoste','KsLbHArxEuU'],['Jakub Żerdzicki','rc2k3SGI2s8']].map(([n,u])=>['Foto',`${n} / Unsplash`,`https://unsplash.com/photos/${u}`])];
 const showS=k=>{$('src').innerHTML=S.filter(s=>k==='Todas'||s[0]===k).map(([t,n,u])=>`<li><span>${t}</span><a href="${u}">${n}</a></li>`).join('');for(const x of $('sf').children)x.setAttribute('aria-pressed',x.textContent===k)};
 $('sf').innerHTML=['Todas','Oficial','Setorial','Imprensa','Foto'].map(k=>`<button type="button">${k}</button>`).join('');
 $('sf').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')showS(e.target.textContent)});
@@ -774,6 +845,23 @@ if(window.self!==window.top)$('pbtn').style.display='none';else $('pbtn').addEve
 
 {const g=$('nov');const W=['D','S','T','Q','Q','S','S'];let s=W.map((d,i)=>`<span class="dw">${d}</span>`).join('');
 const off=new Date(2027,10,1).getDay();let k=0;for(let i=0;i<off;i++)s+='<i></i>';for(let d=1;d<=30;d++){const on=(off+d-1)%7===1;s+=`<i class="${on?'on':''}" style="--d:${on?(k++)*150:0}ms">${d}</i>`}g.innerHTML=s;}
+
+{const N=[['Públicos',2721,'#15354b'],['Privados com fins lucrativos',2011,'#4f87a6'],['Sem fins lucrativos (filantrópicos e outros)',1815,'#a9c2d2']],T=6547,C=2*Math.PI*80;
+let acc=0;$('dn').innerHTML=N.map(([n,v,c])=>{const L=v/T*C;const s=`<circle cx="110" cy="110" r="80" stroke="${c}" data-l="${L}" stroke-dasharray="0 ${C}" stroke-dashoffset="${-acc}"/>`;acc+=L;return s}).join('');
+$('dnl').innerHTML=N.map(([n,v,c])=>`<li><i style="background:${c}"></i><b>${(v/T*100).toFixed(1).replace('.',',')}%</b><span>${n} · ${fmt(v)}</span></li>`).join('');
+const RG=[['Nordeste',1199,559,262],['Sudeste',585,732,837],['Sul',212,217,550],['Centro-Oeste',348,328,116],['Norte',377,175,50]].sort((a,b)=>(b[1]+b[2]+b[3])-(a[1]+a[2]+a[3]));
+const mx=Math.max(...RG.map(r=>r[1]+r[2]+r[3]));
+$('rb').innerHTML=RG.map(([n,p,pr,sf],k)=>{const t=p+pr+sf;return `<div class="rbar"><span>${n}</span><div class="tr" style="width:${(t/mx*100).toFixed(1)}%">${[[p,'#15354b'],[pr,'#4f87a6'],[sf,'#a9c2d2']].map(([v,c],j)=>`<i style="flex:${v};background:${c};--d:${k*120+j*80}ms" title="${fmt(v)}"><em>${fmt(v)}</em></i>`).join('')}</div><b>${fmt(t)}</b></div>`}).join('');
+$('rbl').innerHTML=N.map(([n,v,c])=>`<li><i style="background:${c}"></i><span>${n}</span></li>`).join('');
+const RI=[[87,'funcionam 24 horas'],[86,'têm centro cirúrgico'],[61,'têm centro obstétrico'],[46,'têm unidade neonatal']],RC=2*Math.PI*70;
+$('rg').innerHTML=RI.map(([v,t],k)=>`<div class="ring"><div class="rw"><svg viewBox="0 0 170 170"><circle class="bg" cx="85" cy="85" r="70"/><circle class="fg" cx="85" cy="85" r="70" data-l="${v/100*RC}" style="--d:${k*150}ms"/></svg><div class="v">${v}%</div></div><p>${t}</p></div>`).join('');
+const PR=[['Sudeste',42.58],['Brasil',36.06],['Norte',27.52]];
+$('per').innerHTML='<div class="hd2">Leitos de UTI por 100 mil habitantes</div>'+PR.map(([n,v],k)=>`<div class="pr"><span>${n}</span><div class="tr"><div class="fl" style="width:${(v/42.58*100).toFixed(1)}%;--d:${k*150}ms"></div></div><b>${String(v).replace('.',',')}</b></div>`).join('');
+const fire=el=>{el.querySelectorAll('circle[data-l]').forEach(c=>{const L=+c.dataset.l,Cc=+c.getAttribute('r')*2*Math.PI;c.style.strokeDasharray=`${L} ${Cc}`})};
+const io2=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');fire(e.target);io2.unobserve(e.target)}},{threshold:.2});
+['dn','rb','rg','per'].forEach(id=>io2.observe(id==='dn'?$('dn').parentElement:$(id)));
+document.querySelectorAll('.uti').forEach(x=>io2.observe(x));
+$('rg').querySelectorAll('.ring').forEach(r=>io2.observe(r));}
 const views=[...document.querySelectorAll('.view')].map(v=>v.dataset.view);
 const go=()=>{let h=location.hash.slice(1);if(h==='dados'||h==='projeto')h='hospitais';const v=views.includes(h)?h:'inicio';for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.dataset.view===v);for(const a of document.querySelectorAll('.menu a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}$('menu').classList.remove('open');{const m=$('menu'),c=m.querySelector('[aria-current]');if(c&&m.scrollWidth>m.clientWidth)m.scrollLeft=c.offsetLeft-(m.clientWidth-c.offsetWidth)/2;}$('burger').setAttribute('aria-expanded','false');window.scrollTo(0,0)};
 window.addEventListener('hashchange',go);go();
