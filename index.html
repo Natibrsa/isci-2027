@@ -42,7 +42,10 @@ a{color:inherit}
 .cta:hover{background:var(--hd);color:#fff}
 .burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--hd);color:var(--hd);min-height:44px;padding:0 16px;font:500 15px Inter,sans-serif;cursor:pointer}
 a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-@media(max-width:1240px){.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:8px max(5vw,20px) 20px;border-bottom:1px solid var(--line)}.menu.open{display:flex}.burger{display:inline-flex;align-items:center}.top .cta{display:none}}
+.burger{display:none!important}
+.menu a{white-space:nowrap;flex:none}
+@media(max-width:1240px){.top .w{flex-wrap:wrap;row-gap:0;min-height:0;padding-top:10px}.top .cta{margin-left:auto;min-height:40px;padding:8px 18px}.menu{order:3;flex:0 0 calc(100% + 2*max(5vw,20px));margin:8px calc(-1*max(5vw,20px)) 0;padding:0 max(5vw,20px);border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.menu::-webkit-scrollbar{display:none}.menu a{font-size:14.5px;padding:10px 12px;min-height:44px}.menu a:first-child{padding-left:0}.dprog{top:118px}.dtoc{top:150px}html{scroll-padding-top:130px}.dsec{scroll-margin-top:140px}}
+@media(max-width:600px){.top .w{padding-top:8px}.top .cta{font-size:14px}.dprog{top:108px}}
 /* views */
 .view{display:none}.view.on{display:block;animation:fade .4s ease}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -772,7 +775,7 @@ if(window.self!==window.top)$('pbtn').style.display='none';else $('pbtn').addEve
 {const g=$('nov');const W=['D','S','T','Q','Q','S','S'];let s=W.map((d,i)=>`<span class="dw">${d}</span>`).join('');
 const off=new Date(2027,10,1).getDay();let k=0;for(let i=0;i<off;i++)s+='<i></i>';for(let d=1;d<=30;d++){const on=(off+d-1)%7===1;s+=`<i class="${on?'on':''}" style="--d:${on?(k++)*150:0}ms">${d}</i>`}g.innerHTML=s;}
 const views=[...document.querySelectorAll('.view')].map(v=>v.dataset.view);
-const go=()=>{let h=location.hash.slice(1);if(h==='dados'||h==='projeto')h='hospitais';const v=views.includes(h)?h:'inicio';for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.dataset.view===v);for(const a of document.querySelectorAll('.menu a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}$('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false');window.scrollTo(0,0)};
+const go=()=>{let h=location.hash.slice(1);if(h==='dados'||h==='projeto')h='hospitais';const v=views.includes(h)?h:'inicio';for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.dataset.view===v);for(const a of document.querySelectorAll('.menu a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}$('menu').classList.remove('open');{const m=$('menu'),c=m.querySelector('[aria-current]');if(c&&m.scrollWidth>m.clientWidth)m.scrollLeft=c.offsetLeft-(m.clientWidth-c.offsetWidth)/2;}$('burger').setAttribute('aria-expanded','false');window.scrollTo(0,0)};
 window.addEventListener('hashchange',go);go();
 $('burger').addEventListener('click',()=>{const o=$('menu').classList.toggle('open');$('burger').setAttribute('aria-expanded',o)});
 }
