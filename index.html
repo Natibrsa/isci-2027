@@ -246,6 +246,16 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 .hrs i{display:block;background:#c5d5e0;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
 .hrs .on i{background:var(--hd)}
 .hrs span{position:absolute;top:100%;margin-top:10px;font-size:13px;color:var(--mut)}
+.inc{list-style:none;margin:0;padding:0;border-top:1px solid var(--hd)}
+.inc li{display:grid;grid-template-columns:7.5em minmax(0,1.3fr) minmax(0,1.6fr) minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.inc time{font:300 19px var(--disp);color:var(--hd);white-space:nowrap}
+.inc h3{font-size:17.5px;line-height:1.3}
+.inc .pl{display:block;font-size:14px;color:var(--mut);margin-top:4px}
+.inc p{font-size:15.5px;color:var(--ink)}
+.inc em{display:block;font-style:normal;font-size:14.5px;font-weight:500;color:var(--hd)}
+.inc em.k{color:var(--wine)}
+.inc a{display:inline-block;margin-top:6px;font-size:13.5px;color:var(--mut)}
+@media(max-width:860px){.inc li{grid-template-columns:minmax(0,1fr);gap:8px}}
 .tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--hd)}
 .tl li{padding:24px 24px 0 0}
 .tl li+li{border-left:1px solid var(--line);padding-left:24px}
@@ -433,6 +443,10 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 .rbar:nth-child(2) .tr{transition-delay:.1s}.rbar:nth-child(3) .tr{transition-delay:.2s}.rbar:nth-child(4) .tr{transition-delay:.3s}.rbar:nth-child(5) .tr{transition-delay:.4s}
 .rbar .tr i em{font-style:normal;font-size:12.5px;color:#fff;padding-left:8px;line-height:34px;white-space:nowrap;overflow:hidden;display:block}
 .rbar b{font:300 24px var(--disp);color:var(--hd);text-align:right;font-variant-numeric:tabular-nums}
+.ufb{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 56px;grid-auto-flow:column;grid-template-rows:repeat(14,auto)}
+.ufb .rbar{grid-template-columns:2.4em minmax(0,1fr) 3.4em;gap:12px}
+.ufb .rbar>span{font-size:14.5px}.ufb .rbar .tr{height:16px;gap:1px}.ufb .rbar b{font-size:17px}
+@media(max-width:860px){.ufb{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-template-rows:none}}
 .lgd.row3{grid-template-columns:repeat(3,minmax(0,max-content));gap:12px 40px;margin-top:24px}
 .lgd.row3 li{align-items:center}.lgd.row3 li i{margin-top:0;grid-row:auto}
 .rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
@@ -489,6 +503,15 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
       <div><b>1.500+</b><span>profissionais por circuito</span></div>
     </div>
   </div></div>
+  <div class="sec dark pano"><div class="w">
+    <div class="split hd"><div><div class="ix">Brasil · CNES out. 2026</div><h2>6.644<br>hospitais</h2></div><p class="cap" style="margin-top:0">É o tamanho do que o ISCI 2027 quer proteger. Hospitais gerais e especializados em funcionamento no país.</p></div>
+    <div class="pnums">
+      <div><b>2.788</b><span>públicos</span></div>
+      <div><b>2.026</b><span>privados</span></div>
+      <div><b>1.830</b><span>filantrópicos</span></div>
+    </div>
+    <a class="arrow" style="margin-top:40px;color:#fff" href="#hospitais">Ver por região e por estado</a>
+  </div></div>
 
   <div class="sec soft"><div class="w">
     <div class="split" style="margin-bottom:clamp(48px,6vw,80px)"><h2>Cotas de<br>patrocínio</h2><p>Todas incluem uma página de anúncio na Revista ISCI 2027 e vídeo nas transmissões do circuito online.</p></div>
@@ -536,35 +559,41 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
   <div class="sec dark pano"><div class="w">
     <div class="split hd"><div><div class="ix">Panorama · Brasil</div><h2>Os hospitais<br>do Brasil</h2></div><p class="cap" style="margin-top:0">O tamanho do que o projeto quer proteger: milhares de prédios que não fecham, com pacientes que dependem de equipe para sair.</p></div>
     <div class="pnums">
-      <div class="rv"><b data-n="6547">6.547</b><span>hospitais gerais e especializados em funcionamento</span></div>
-      <div class="rv" style="--d:120ms"><b data-n="459856">459.856</b><span>leitos de internação</span></div>
+      <div class="rv"><b data-n="6644">6.644</b><span>hospitais gerais e especializados em funcionamento</span></div>
+      <div class="rv" style="--d:120ms"><b data-n="515569">515.569</b><span>leitos nesses hospitais</span></div>
       <div class="rv" style="--d:240ms"><b data-n="73160">73.160</b><span>leitos de UTI</span></div>
     </div>
-    <p class="small" style="margin-top:20px">CNES, dados abertos do Ministério da Saúde, base publicada em jun. 2025 (hospitais); CNES set. 2024, via Observatório Hospitalar Fiocruz (leitos); Amib, 2024 (UTI).</p>
+    <p class="small" style="margin-top:20px">CNES/DataSUS, base <a href="https://dadosabertos.saude.gov.br/dataset/hospitais-e-leitos" target="_blank" rel="noopener">Hospitais e Leitos</a>, competência out. 2026 (hospitais e leitos); Amib, 2024 (UTI).</p>
   </div></div>
   <div class="sec soft"><div class="w chart2" style="align-items:center">
-    <div><div class="ix">Quem mantém</div><h2>Públicos e<br>privados</h2><p class="mut cap">Quatro em cada dez hospitais são públicos. Os filantrópicos e demais entidades sem fins lucrativos somam mais de um quarto.</p><p class="small src1">CNES, natureza jurídica do estabelecimento, jun. 2025</p></div>
-    <div class="donut rv"><svg viewBox="0 0 220 220" id="dn" role="img" aria-label="Hospitais por natureza: públicos 2.721, privados com fins lucrativos 2.011, sem fins lucrativos 1.815"></svg><ul class="lgd" id="dnl"></ul></div>
+    <div><div class="ix">Quem mantém</div><h2>Públicos e<br>privados</h2><p class="mut cap">Quatro em cada dez hospitais são públicos. Os filantrópicos somam mais de um quarto.</p><p class="small src1">CNES/DataSUS, Hospitais e Leitos, out. 2026</p></div>
+    <div class="donut rv"><svg viewBox="0 0 220 220" id="dn" role="img" aria-label="Hospitais por natureza: públicos 2.788, privados 2.026, filantrópicos 1.830"></svg><ul class="lgd" id="dnl"></ul></div>
   </div></div>
   <div class="sec"><div class="w">
     <div class="split hd"><div><div class="ix">Onde estão</div><h2>Hospitais<br>por região</h2></div><p>No Nordeste e no Norte, a maioria é pública. No Sul e no Sudeste, predominam os hospitais privados e filantrópicos.</p></div>
     <div class="rbars" id="rb"></div>
     <ul class="lgd row3" id="rbl"></ul>
-    <p class="small" style="margin-top:20px">Hospitais gerais e especializados ativos, por região e natureza jurídica. CNES, jun. 2025.</p>
+    <p class="small" style="margin-top:20px">Hospitais gerais e especializados, por região e natureza. CNES/DataSUS, Hospitais e Leitos, out. 2026.</p>
   </div></div>
   <div class="sec soft"><div class="w">
+    <div class="split hd"><div><div class="ix">Estado por estado</div><h2>Hospitais<br>por UF</h2></div><p>São Paulo, Minas Gerais e Bahia concentram mais de um quarto dos hospitais do país. Cada barra mostra públicos, privados e filantrópicos.</p></div>
+    <div class="rbars ufb" id="uf"></div>
+    <ul class="lgd row3" id="ufl"></ul>
+    <p class="small" style="margin-top:20px">Hospitais gerais e especializados, por unidade da federação. CNES/DataSUS, Hospitais e Leitos, out. 2026.</p>
+  </div></div>
+  <div class="sec"><div class="w">
     <div class="split hd"><div><div class="ix">O que funciona dentro</div><h2>Risco que<br>não dorme</h2></div><p>Quase todos operam 24 horas e têm centro cirúrgico. Quase metade cuida de recém-nascidos.</p></div>
     <div class="rings" id="rg"></div>
     <p class="small" style="margin-top:20px">Percentual dos 6.547 hospitais com cada serviço. CNES, jun. 2025.</p>
   </div></div>
-  <div class="sec"><div class="w chart2">
+  <div class="sec soft"><div class="w chart2">
     <div><div class="ix">Terapia intensiva</div><h2>Leitos<br>de UTI</h2><p class="mut cap">73.160 leitos em 2024, 52% a mais que em 2014. São os pacientes mais difíceis de deslocar num incêndio.</p><p class="small src1">Amib, A Medicina Intensiva no Brasil, 2024, via Agência Brasil</p></div>
     <div>
       <div class="uti rv"><div class="ub"><i style="flex:37820"><span>SUS · 37.820</span></i><i style="flex:35340"><span>Saúde suplementar · 35.340</span></i></div></div>
       <div class="per rv" id="per"></div>
     </div>
   </div></div>
-  <div class="sec soft"><div class="w">
+  <div class="sec"><div class="w">
     <div class="split" style="margin-bottom:clamp(48px,6vw,80px)"><h2>O desafio</h2><p>No hospital, o incêndio ameaça quem não sai sozinho e serviços que não podem parar.</p></div>
     <div class="lg">
       <div><div class="mk a"></div><h3>Pacientes dependentes</h3><p>Retirada exige equipe, equipamento e oxigênio.</p></div>
@@ -573,7 +602,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
       <div><div class="mk d"></div><h3>Obras e reformas</h3><p>Rotas e compartimentos mudam com a obra.</p></div>
     </div>
   </div></div>
-  <div class="sec"><div class="w">
+  <div class="sec soft"><div class="w">
     <div class="split" style="margin-bottom:clamp(40px,5vw,64px)"><h2>Conter e<br>deslocar</h2><p>A primeira resposta nem sempre é evacuar o prédio. Muitas vezes é levar os pacientes ao compartimento protegido ao lado.</p></div>
     <div class="plan" role="img" aria-label="Planta de uma ala: fumaça contida à esquerda, pacientes deslocados pela porta corta-fogo para a zona segura à direita.">
       <svg viewBox="0 0 1200 300">
@@ -598,6 +627,16 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
     </div>
   </div></div>
   
+  <div class="sec"><div class="w">
+    <div class="split hd"><div><div class="ix">Brasil · 2021 a 2026</div><h2>Incêndios<br>recentes em<br>hospitais</h2></div><p>Onze casos noticiados nos últimos cinco anos, em oito estados. Seleção feita a partir da imprensa, com link para cada fonte. Não é estatística oficial: ela não existe no Brasil.</p></div>
+    <div class="nums" style="margin-bottom:clamp(40px,5vw,64px)">
+      <div><b>11</b><span>casos em 8 estados</span></div>
+      <div><b>6+</b><span>mortes em 3 casos</span></div>
+      <div><b>6 de 11</b><span>com origem apontada em ar-condicionado, refrigeração ou equipamento elétrico</span></div>
+    </div>
+    <ol class="inc"><li class="rv"><time>28 mai 2021</time><div><h3>Hospital Nestor Piva</h3><span class="pl">Aracaju, SE</span></div><p>Fogo atingiu a ala de Covid-19. Pacientes transferidos para outros hospitais.</p><div><em class="k">Ao menos 4 mortes</em><a href="https://jovempan.com.br/brasil/incendio-atinge-ala-de-hospital-destinada-a-covid-19-e-deixa-ao-menos-quatro-mortos-em-sergipe/" target="_blank" rel="noopener">Jovem Pan</a></div></li><li class="rv"><time>8 jun 2022</time><div><h3>Hospital São Lucas</h3><span class="pl">Rio de Janeiro, RJ</span></div><p>Pacientes retirados em macas e cadeiras de rodas para prédios vizinhos e uma escola.</p><div><em class="">Sem vítimas</em><a href="https://agenciabrasil.ebc.com.br/geral/noticia/2022-06/pacientes-retornam-hospital-no-rio-apos-incendio-ser-controlado" target="_blank" rel="noopener">Agência Brasil</a></div></li><li class="rv"><time>12 set 2023</time><div><h3>Hospital Municipal Dr. Alberto Tolentino Sotelo</h3><span class="pl">Santarém, PA</span></div><p>Fogo de madrugada. Pacientes realocados em ginásio e arena da cidade.</p><div><em class="">Inalação de fumaça, sem feridos graves</em><a href="https://dol.com.br/noticias/santarem/827268/pacientes-ja-estao-realocados-apos-incendio-em-hospital" target="_blank" rel="noopener">DOL</a></div></li><li class="rv"><time>11 jan 2024</time><div><h3>Hospital São Luiz Morumbi</h3><span class="pl">São Paulo, SP</span></div><p>Fumaça de um equipamento eletrônico atingiu duas UTIs. 47 pacientes transferidos.</p><div><em class="k">1 morte</em><a href="https://sbtnews.sbt.com.br/noticia/brasil/paciente-morre-durante-principio-de-incendio-no-hospital-sao-luiz-do-morumbi" target="_blank" rel="noopener">SBT News</a></div></li><li class="rv"><time>10 set 2024</time><div><h3>Hospital Federal dos Servidores do Estado</h3><span class="pl">Rio de Janeiro, RJ</span></div><p>Fogo em equipamento de refrigeração no 11º andar. Internados evacuados por segurança.</p><div><em class="">Sem feridos</em><a href="https://jovempan.com.br/brasil/incendio-de-grandes-proporcoes-atinge-hospital-dos-servidores-no-rio-de-janeiro/" target="_blank" rel="noopener">Jovem Pan</a></div></li><li class="rv"><time>11 mai 2025</time><div><h3>Hospital de Emergência e Trauma Senador Humberto Lucena</h3><span class="pl">João Pessoa, PB</span></div><p>Curto-circuito em ar-condicionado, segundo o hospital. 72 pacientes transferidos.</p><div><em class="">Sem vítimas</em><a href="https://sampi.net.br/nacional/noticias/2902558/brasil-e-mundo/2025/05/video-mostra-fogo-em-hospital-72-pacientes-sao-transferidos" target="_blank" rel="noopener">Sampi</a></div></li><li class="rv"><time>25 jun 2025</time><div><h3>MultiHospital Florianópolis</h3><span class="pl">Florianópolis, SC</span></div><p>Fogo na sala de descanso dos funcionários, contido no ambiente.</p><div><em class="">11 intoxicados por fumaça</em><a href="https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-atinge-hospital-e-11-pessoas-ficam-intoxicadas-em-sc/" target="_blank" rel="noopener">CNN Brasil</a></div></li><li class="rv"><time>27 dez 2025</time><div><h3>Hospital Israelita Albert Einstein, unidade Perdizes</h3><span class="pl">São Paulo, SP</span></div><p>Fogo no 4º andar, atribuído a curto-circuito. Pacientes retirados do andar.</p><div><em class="">Sem vítimas</em><a href="https://www.correiobraziliense.com.br/brasil/2025/12/7321898-incendio-atinge-hospital-albert-einstein-pacientes-sao-retirados.html" target="_blank" rel="noopener">Correio Braziliense</a></div></li><li class="rv"><time>30 jan 2026</time><div><h3>Icesp, complexo do Hospital das Clínicas da FMUSP</h3><span class="pl">São Paulo, SP</span></div><p>Fogo no gerador que abastecia o prédio. 8 pacientes transferidos.</p><div><em class="k">1 morte na transferência</em><a href="https://agenciabrasil.ebc.com.br/geral/noticia/2026-01/morre-paciente-do-icesp-apos-transferencia-por-causa-de-incendio" target="_blank" rel="noopener">Agência Brasil</a></div></li><li class="rv"><time>14 jul 2026</time><div><h3>Hospital Universitário do Ceará</h3><span class="pl">Fortaleza, CE</span></div><p>Fogo em laboratório sem pacientes. Uma torre evacuada por precaução.</p><div><em class="">Sem vítimas</em><a href="https://www.opovo.com.br/noticias/fortaleza/2026/07/14/incendio-atinge-laboratorio-no-hospital-universitario-do-ceara.html" target="_blank" rel="noopener">O Povo</a></div></li><li class="rv"><time>3 dez 2026</time><div><h3>Hospital das Clínicas da UFMG</h3><span class="pl">Belo Horizonte, MG</span></div><p>Incêndio em imóvel vizinho. A fumaça chegou aos ambulatórios e cerca de mil pessoas foram remanejadas.</p><div><em class="">Sem feridos graves informados</em><a href="https://www.otempo.com.br/cidades/2026/12/3/mil-pessoas-sao-remanejadas-no-hospital-das-clinicas-durante-incendio-em-bh" target="_blank" rel="noopener">O Tempo</a></div></li></ol>
+    <p class="small" style="margin-top:24px">Dados conforme as reportagens na data de publicação. Causas citadas são informações preliminares das fontes, sujeitas a perícia.</p>
+  </div></div>
   <div class="sec soft"><div class="w chart2">
     <div><div class="ix">01 · Brasil</div><h2>Notícias<br>por ano</h2><p class="mut cap">Incêndios em hospitais noticiados no país. A fonte estima captar menos de 3% das ocorrências reais.</p><p class="small src1">Instituto Sprinkler Brasil, jan. 2024</p></div>
     <div class="cols" id="c1" role="img" aria-label="Notícias de incêndios em hospitais: 2020, 28; 2021, 30; 2022, 42; 2023, 49"></div>
@@ -657,12 +696,12 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
       <div class="rv"><b>03</b><h3>Resultado público</h3><p>Primeiros números apresentados nas palestras de novembro e publicados na revista, com método e fonte.</p></div>
     </div>
   </div></div>
-<div class="sec"><div class="w">
+<div class="sec soft"><div class="w">
     <div class="split" style="margin-bottom:clamp(40px,5vw,64px)"><h2>20 artigos</h2><p>Cada artigo entrega uma ferramenta de uso real. Títulos de trabalho, sujeitos à banca.</p></div>
     <ol class="arts" id="arts"></ol>
     <p class="small" style="margin-top:28px">Banca editorial e autores em formação. Especialistas que queiram propor um artigo podem <a href="#contato">falar com a Firek</a>.</p>
   </div></div>
-  <div class="sec soft"><div class="w">
+  <div class="sec"><div class="w">
     <div class="split hd"><div><span class="tag">Previsto</span><h2>Calendário<br>2027</h2></div><p>Seis fases, da formação da banca à revista publicada. Datas previstas, sujeitas a confirmação pela Firek.</p></div>
     <div class="phases" id="phases"></div>
     <div class="dl">
@@ -688,7 +727,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
   </div></div>
   <div class="sec soft"><div class="w">
     <div class="split hd"><div><span class="tag">Proposta, sujeita a confirmação</span><h2>O que cada<br>cota entrega</h2></div><p>O que cada cota entrega, do vídeo na transmissão à marca na revista. Itens marcados como proposta ainda serão confirmados pela Firek.</p></div>
-    <div class="mxw rv"><table class="mx"><thead><tr><th></th><th><small>R$</small>10 mil</th><th><small>R$</small>7 mil</th><th><small>R$</small>5 mil</th></tr></thead><tbody>
+    <div class="mxw rv"><table class="mx"><thead><tr><th></th><th><small>R$</small>7 mil</th><th><small>R$</small>5 mil</th><th><small>R$</small>3 mil</th></tr></thead><tbody>
       <tr><th>Vídeo de 1 minuto nas palestras ao vivo</th><td>Nos 5 dias</td><td>Em 2 dias</td><td>Em 1 dia</td></tr>
       <tr><th>Página de anúncio na Revista ISCI 2027</th><td>1 página</td><td>1 página</td><td>1 página</td></tr>
       <tr><th>Agradecimento ao vivo pelo apresentador</th><td>Nos 5 dias<i>Proposta</i></td><td>Em 2 dias<i>Proposta</i></td><td>Em 1 dia<i>Proposta</i></td></tr>
@@ -850,7 +889,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 const $=id=>document.getElementById(id);
 const fmt=n=>n.toLocaleString('pt-BR');
 
-const TI=[['10',5,'Vídeo de 1 minuto nos 5 dias'],['7',2,'Vídeo de 1 minuto em 2 dias'],['5',1,'Vídeo de 1 minuto em 1 dia']];
+const TI=[['7',5,'Vídeo de 1 minuto nos 5 dias'],['5',2,'Vídeo de 1 minuto em 2 dias'],['3',1,'Vídeo de 1 minuto em 1 dia']];
 const tiers=TI.map(([v,d,t])=>`<div class="tier"><div class="v"><small>R$</small>${v} mil</div><ul><li>${t}</li><li>1 página na revista</li></ul><div class="days" aria-label="${d} de 5 dias">${[1,2,3,4,5].map(i=>`<i class="${i<=d?'on':''}"></i>`).join('')}</div></div>`).join('');
 $('tiers').innerHTML=tiers;$('tiers2').innerHTML=tiers;
 
@@ -900,7 +939,7 @@ const hi=r=>{sel=sel===r?null:r;for(const p of $('map').querySelectorAll('path')
 $('reg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)hi(b.dataset.r)});
 $('map').addEventListener('click',e=>{const p=e.target.closest('path');if(p)hi(p.dataset.r)});
 
-const S=[['Oficial','Presidência da República. Lei nº 13.425/2017, prevenção e combate a incêndio','https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Lei/L13425.htm'],['Oficial','Alesp. Decreto Estadual nº 69.118/2024, regulamento de SCI de São Paulo','https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-69118-09.12.2024.html'],['Setorial','ABNT. Catálogo de normas técnicas brasileiras','https://www.abntcatalogo.com.br/'],['Setorial','NFPA 101, Life Safety Code','https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101'],['Setorial','NFPA 99, Health Care Facilities Code','https://www.nfpa.org/codes-and-standards/nfpa-99-standard-development/99'],['Oficial','Ministério da Saúde. CNES, dados abertos de estabelecimentos (base publicada em junho de 2025)','https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos.zip'],['Oficial','Fiocruz, Observatório Hospitalar. Análise dos registros do CNES, set. 2024','https://observatoriohospitalar.fiocruz.br/debates-e-opinioes/analise-dos-registros-do-cadastro-nacional-de-estabelecimento-cnes'],['Setorial','Amib. A Medicina Intensiva no Brasil, 2024, via Agência Brasil','https://agenciabrasil.ebc.com.br/saude/noticia/2024-11/leitos-de-uti-crescem-52-em-10-anos-distribuicao-e-desigual'],['Oficial','Anvisa e OPAS. Segurança contra incêndio em estabelecimentos assistenciais de saúde, 2014','https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/1564/1/ANVISA_Seguran%c3%a7a%20contra%20inc%c3%aandio%20em%20estabelecimentos%20assistenciais%20de%20sa%c3%bade_1ed_2014.pdf'],['Oficial','OMS. Hospital Safety Index, 2ª edição','https://www.who.int/publications/i/item/9789241548984'],['Oficial','Anvisa. RDC nº 50/2002','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/res0050_21_02_2002.html'],['Oficial','MTE. NR-23, Proteção contra incêndios','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-23-atualizada-2022.pdf'],['Oficial','Anvisa. RDC nº 36/2013, segurança do paciente','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html'],['Oficial','CNES/Ministério da Saúde, compilado pelo CFM. Leitos SUS por região 2010 a 2023','https://portal.cfm.org.br/wp-content/uploads/2024/04/Leitos-SUS-por-regiao-2010-a-2023.pdf'],['Oficial','USFA/FEMA. Hospital fires, 2012 a 2014','https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-hospital.html'],['Oficial','FDA. Preventing Surgical Fires, 2012','https://fda.gov/media/83903/download'],['Oficial','NHS Wales SES. Fire statistics report 2023','https://nwssp.nhs.wales/ourservices/specialist-estates-services/specialist-estates-services-documents/specialist-estates-services-notifications-sesns/sesn-24-07-nhs-estate-in-wales-fire-statistics-report-fire-incidents-and-unwanted-fire-signals-2023/'],['Oficial','OPAS/OMS. Safe Hospitals','https://www.paho.org/en/health-emergencies/safe-hospitals'],['Setorial','Instituto Sprinkler Brasil. Notícias de incêndios em hospitais crescem 16,9% em 2023','https://legismap.com.br/conteudos/artigos-e-noticias/noticias-de-incendios-em-hospitais-crescem-16-9-em-2023'],['Setorial','Instituto Sprinkler Brasil. Estatísticas 2012 a 2025','https://sprinklerbrasil.org.br/estatisticas/'],['Setorial','Firek. ISCI, edições anteriores','https://firek.com.br/isci/'],['Setorial','Firek. Canal no YouTube (@firek_seguranca)','https://www.youtube.com/@firek_seguranca'],['Imprensa','Agência Brasil. Incêndio no Hospital Badim, 2019','https://agenciabrasil.ebc.com.br/geral/noticia/2019-10/morre-20a-vitima-do-incendio-no-hospital-badim-no-rio'],['Imprensa','Agência Brasil. Incêndio no Hospital Federal de Bonsucesso, 2020','https://agenciabrasil.ebc.com.br/geral/noticia/2020-10/incendio-atinge-hospital-federal-de-bonsucesso-no-rio'],['Imprensa','CNN Brasil. Sobe para 12 o número de vítimas depois do incêndio no HFB, 2020','https://www.cnnbrasil.com.br/nacional/sobe-para-12-o-numero-de-vitimas-depois-do-incendio-do-hfb/'],['Imprensa','Al Jazeera. Romania: fire at coronavirus intensive care unit kills 10, 2020','https://www.aljazeera.com/news/2020/11/14/romania-10-die-in-fire-at-coronavirus-intensive-care-unit'],['Imprensa','Asharq Al-Awsat. Iraq Interior Ministry: 82 killed in Baghdad hospital fire, 2021','https://english.aawsat.com/home/article/2938221/iraq-interior-ministry-82-killed-baghdad-hospital-fire'],['Imprensa','NPR. India hospital fire kills 10 newborn babies, 2024','https://www.npr.org/2024/11/16/nx-s1-5193814/india-hospital-fire-kills-10-newborn-babies'],...[['Tasha Kostyuk','Pk-KuizxQv8'],['Hush Naidoo Jade Photography','ZCO_5Y29s8k'],['Marcel Scholte','LPurJnihmQI'],['Irshad Pathan','3EIraOmufG4'],['National Cancer Institute','1c8sj2IO2I4'],['Valentin Lacoste','KsLbHArxEuU'],['Jakub Żerdzicki','rc2k3SGI2s8']].map(([n,u])=>['Foto',`${n} / Unsplash`,`https://unsplash.com/photos/${u}`])];
+const S=[['Imprensa','Jovem Pan. Hospital Nestor Piva, Aracaju, SE, 28 mai 2021','https://jovempan.com.br/brasil/incendio-atinge-ala-de-hospital-destinada-a-covid-19-e-deixa-ao-menos-quatro-mortos-em-sergipe/'],['Imprensa','Agência Brasil. Hospital São Lucas, Rio de Janeiro, RJ, 8 jun 2022','https://agenciabrasil.ebc.com.br/geral/noticia/2022-06/pacientes-retornam-hospital-no-rio-apos-incendio-ser-controlado'],['Imprensa','DOL. Hospital Municipal Dr. Alberto Tolentino Sotelo, Santarém, PA, 12 set 2023','https://dol.com.br/noticias/santarem/827268/pacientes-ja-estao-realocados-apos-incendio-em-hospital'],['Imprensa','SBT News. Hospital São Luiz Morumbi, São Paulo, SP, 11 jan 2024','https://sbtnews.sbt.com.br/noticia/brasil/paciente-morre-durante-principio-de-incendio-no-hospital-sao-luiz-do-morumbi'],['Imprensa','Jovem Pan. Hospital Federal dos Servidores do Estado, Rio de Janeiro, RJ, 10 set 2024','https://jovempan.com.br/brasil/incendio-de-grandes-proporcoes-atinge-hospital-dos-servidores-no-rio-de-janeiro/'],['Imprensa','Sampi. Hospital de Emergência e Trauma Senador Humberto Lucena, João Pessoa, PB, 11 mai 2025','https://sampi.net.br/nacional/noticias/2902558/brasil-e-mundo/2025/05/video-mostra-fogo-em-hospital-72-pacientes-sao-transferidos'],['Imprensa','CNN Brasil. MultiHospital Florianópolis, Florianópolis, SC, 25 jun 2025','https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-atinge-hospital-e-11-pessoas-ficam-intoxicadas-em-sc/'],['Imprensa','Correio Braziliense. Hospital Israelita Albert Einstein, unidade Perdizes, São Paulo, SP, 27 dez 2025','https://www.correiobraziliense.com.br/brasil/2025/12/7321898-incendio-atinge-hospital-albert-einstein-pacientes-sao-retirados.html'],['Imprensa','Agência Brasil. Icesp, complexo do Hospital das Clínicas da FMUSP, São Paulo, SP, 30 jan 2026','https://agenciabrasil.ebc.com.br/geral/noticia/2026-01/morre-paciente-do-icesp-apos-transferencia-por-causa-de-incendio'],['Imprensa','O Povo. Hospital Universitário do Ceará, Fortaleza, CE, 14 jul 2026','https://www.opovo.com.br/noticias/fortaleza/2026/07/14/incendio-atinge-laboratorio-no-hospital-universitario-do-ceara.html'],['Imprensa','O Tempo. Hospital das Clínicas da UFMG, Belo Horizonte, MG, 3 dez 2026','https://www.otempo.com.br/cidades/2026/12/3/mil-pessoas-sao-remanejadas-no-hospital-das-clinicas-durante-incendio-em-bh'],['Oficial','Ministério da Saúde. CNES/DataSUS, Hospitais e Leitos, competência outubro de 2026','https://dadosabertos.saude.gov.br/dataset/hospitais-e-leitos'],['Oficial','Presidência da República. Lei nº 13.425/2017, prevenção e combate a incêndio','https://planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Lei/L13425.htm'],['Oficial','Alesp. Decreto Estadual nº 69.118/2024, regulamento de SCI de São Paulo','https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-69118-09.12.2024.html'],['Setorial','ABNT. Catálogo de normas técnicas brasileiras','https://www.abntcatalogo.com.br/'],['Setorial','NFPA 101, Life Safety Code','https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101'],['Setorial','NFPA 99, Health Care Facilities Code','https://www.nfpa.org/codes-and-standards/nfpa-99-standard-development/99'],['Oficial','Ministério da Saúde. CNES, dados abertos de estabelecimentos (base publicada em junho de 2025)','https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos.zip'],['Oficial','Fiocruz, Observatório Hospitalar. Análise dos registros do CNES, set. 2024','https://observatoriohospitalar.fiocruz.br/debates-e-opinioes/analise-dos-registros-do-cadastro-nacional-de-estabelecimento-cnes'],['Setorial','Amib. A Medicina Intensiva no Brasil, 2024, via Agência Brasil','https://agenciabrasil.ebc.com.br/saude/noticia/2024-11/leitos-de-uti-crescem-52-em-10-anos-distribuicao-e-desigual'],['Oficial','Anvisa e OPAS. Segurança contra incêndio em estabelecimentos assistenciais de saúde, 2014','https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/1564/1/ANVISA_Seguran%c3%a7a%20contra%20inc%c3%aandio%20em%20estabelecimentos%20assistenciais%20de%20sa%c3%bade_1ed_2014.pdf'],['Oficial','OMS. Hospital Safety Index, 2ª edição','https://www.who.int/publications/i/item/9789241548984'],['Oficial','Anvisa. RDC nº 50/2002','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/res0050_21_02_2002.html'],['Oficial','MTE. NR-23, Proteção contra incêndios','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-23-atualizada-2022.pdf'],['Oficial','Anvisa. RDC nº 36/2013, segurança do paciente','https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html'],['Oficial','CNES/Ministério da Saúde, compilado pelo CFM. Leitos SUS por região 2010 a 2023','https://portal.cfm.org.br/wp-content/uploads/2024/04/Leitos-SUS-por-regiao-2010-a-2023.pdf'],['Oficial','USFA/FEMA. Hospital fires, 2012 a 2014','https://www.usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-hospital.html'],['Oficial','FDA. Preventing Surgical Fires, 2012','https://fda.gov/media/83903/download'],['Oficial','NHS Wales SES. Fire statistics report 2023','https://nwssp.nhs.wales/ourservices/specialist-estates-services/specialist-estates-services-documents/specialist-estates-services-notifications-sesns/sesn-24-07-nhs-estate-in-wales-fire-statistics-report-fire-incidents-and-unwanted-fire-signals-2023/'],['Oficial','OPAS/OMS. Safe Hospitals','https://www.paho.org/en/health-emergencies/safe-hospitals'],['Setorial','Instituto Sprinkler Brasil. Notícias de incêndios em hospitais crescem 16,9% em 2023','https://legismap.com.br/conteudos/artigos-e-noticias/noticias-de-incendios-em-hospitais-crescem-16-9-em-2023'],['Setorial','Instituto Sprinkler Brasil. Estatísticas 2012 a 2025','https://sprinklerbrasil.org.br/estatisticas/'],['Setorial','Firek. ISCI, edições anteriores','https://firek.com.br/isci/'],['Setorial','Firek. Canal no YouTube (@firek_seguranca)','https://www.youtube.com/@firek_seguranca'],['Imprensa','Agência Brasil. Incêndio no Hospital Badim, 2019','https://agenciabrasil.ebc.com.br/geral/noticia/2019-10/morre-20a-vitima-do-incendio-no-hospital-badim-no-rio'],['Imprensa','Agência Brasil. Incêndio no Hospital Federal de Bonsucesso, 2020','https://agenciabrasil.ebc.com.br/geral/noticia/2020-10/incendio-atinge-hospital-federal-de-bonsucesso-no-rio'],['Imprensa','CNN Brasil. Sobe para 12 o número de vítimas depois do incêndio no HFB, 2020','https://www.cnnbrasil.com.br/nacional/sobe-para-12-o-numero-de-vitimas-depois-do-incendio-do-hfb/'],['Imprensa','Al Jazeera. Romania: fire at coronavirus intensive care unit kills 10, 2020','https://www.aljazeera.com/news/2020/11/14/romania-10-die-in-fire-at-coronavirus-intensive-care-unit'],['Imprensa','Asharq Al-Awsat. Iraq Interior Ministry: 82 killed in Baghdad hospital fire, 2021','https://english.aawsat.com/home/article/2938221/iraq-interior-ministry-82-killed-baghdad-hospital-fire'],['Imprensa','NPR. India hospital fire kills 10 newborn babies, 2024','https://www.npr.org/2024/11/16/nx-s1-5193814/india-hospital-fire-kills-10-newborn-babies'],...[['Tasha Kostyuk','Pk-KuizxQv8'],['Hush Naidoo Jade Photography','ZCO_5Y29s8k'],['Marcel Scholte','LPurJnihmQI'],['Irshad Pathan','3EIraOmufG4'],['National Cancer Institute','1c8sj2IO2I4'],['Valentin Lacoste','KsLbHArxEuU'],['Jakub Żerdzicki','rc2k3SGI2s8']].map(([n,u])=>['Foto',`${n} / Unsplash`,`https://unsplash.com/photos/${u}`])];
 const showS=k=>{$('src').innerHTML=S.filter(s=>k==='Todas'||s[0]===k).map(([t,n,u])=>`<li><span>${t}</span><a href="${u}">${n}</a></li>`).join('');for(const x of $('sf').children)x.setAttribute('aria-pressed',x.textContent===k)};
 $('sf').innerHTML=['Todas','Oficial','Setorial','Imprensa','Foto'].map(k=>`<button type="button">${k}</button>`).join('');
 $('sf').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')showS(e.target.textContent)});
@@ -920,20 +959,23 @@ if(window.self!==window.top)$('pbtn').style.display='none';else $('pbtn').addEve
 {const g=$('nov');const W=['D','S','T','Q','Q','S','S'];let s=W.map((d,i)=>`<span class="dw">${d}</span>`).join('');
 const off=new Date(2027,10,1).getDay();let k=0;for(let i=0;i<off;i++)s+='<i></i>';for(let d=1;d<=30;d++){const on=(off+d-1)%7===1;s+=`<i class="${on?'on':''}" style="--d:${on?(k++)*150:0}ms">${d}</i>`}g.innerHTML=s;}
 
-{const N=[['Públicos',2721,'#15354b'],['Privados com fins lucrativos',2011,'#4f87a6'],['Sem fins lucrativos (filantrópicos e outros)',1815,'#a9c2d2']],T=6547,C=2*Math.PI*80;
+{const N=[['Públicos',2788,'#15354b'],['Privados',2026,'#4f87a6'],['Filantrópicos',1830,'#a9c2d2']],T=6644,C=2*Math.PI*80;
 let acc=0;$('dn').innerHTML=N.map(([n,v,c])=>{const L=v/T*C;const s=`<circle cx="110" cy="110" r="80" stroke="${c}" data-l="${L}" stroke-dasharray="0 ${C}" stroke-dashoffset="${-acc}"/>`;acc+=L;return s}).join('');
 $('dnl').innerHTML=N.map(([n,v,c])=>`<li><i style="background:${c}"></i><b>${(v/T*100).toFixed(1).replace('.',',')}%</b><span>${n} · ${fmt(v)}</span></li>`).join('');
-const RG=[['Nordeste',1199,559,262],['Sudeste',585,732,837],['Sul',212,217,550],['Centro-Oeste',348,328,116],['Norte',377,175,50]].sort((a,b)=>(b[1]+b[2]+b[3])-(a[1]+a[2]+a[3]));
+const RG=[['Nordeste',1238,563,255],['Sudeste',595,746,838],['Sul',211,217,568],['Centro-Oeste',351,318,111],['Norte',393,182,58]].sort((a,b)=>(b[1]+b[2]+b[3])-(a[1]+a[2]+a[3]));
 const mx=Math.max(...RG.map(r=>r[1]+r[2]+r[3]));
 $('rb').innerHTML=RG.map(([n,p,pr,sf],k)=>{const t=p+pr+sf;return `<div class="rbar"><span>${n}</span><div class="tr" style="width:${(t/mx*100).toFixed(1)}%">${[[p,'#15354b'],[pr,'#4f87a6'],[sf,'#a9c2d2']].map(([v,c],j)=>`<i style="flex:${v};background:${c};--d:${k*120+j*80}ms" title="${fmt(v)}"><em>${fmt(v)}</em></i>`).join('')}</div><b>${fmt(t)}</b></div>`}).join('');
 $('rbl').innerHTML=N.map(([n,v,c])=>`<li><i style="background:${c}"></i><span>${n}</span></li>`).join('');
+const UF=[["SP", 222, 355, 402], ["MG", 144, 139, 335], ["BA", 352, 166, 77], ["RJ", 194, 214, 65], ["PR", 138, 128, 161], ["GO", 206, 184, 33], ["PE", 169, 116, 44], ["RS", 35, 39, 253], ["CE", 176, 67, 57], ["MA", 239, 53, 7], ["PA", 151, 82, 37], ["SC", 38, 50, 154], ["MT", 89, 66, 19], ["PB", 92, 52, 12], ["RN", 93, 24, 19], ["AM", 91, 17, 6], ["PI", 65, 38, 10], ["RO", 60, 44, 9], ["MS", 38, 21, 53], ["ES", 35, 38, 36], ["AL", 35, 30, 15], ["TO", 48, 25, 3], ["DF", 18, 47, 6], ["SE", 17, 17, 14], ["AC", 16, 6, 2], ["AP", 18, 4, 1], ["RR", 9, 4, 0]];const umx=UF[0][1]+UF[0][2]+UF[0][3];
+$('uf').innerHTML=UF.map(([n,p,pr,sf])=>{const t=p+pr+sf;return `<div class="rbar"><span>${n}</span><div class="tr" style="width:${(t/umx*100).toFixed(1)}%">${[[p,'#15354b'],[pr,'#4f87a6'],[sf,'#a9c2d2']].map(([v,c])=>`<i style="flex:${v};background:${c}" title="${fmt(v)}"></i>`).join('')}</div><b>${fmt(t)}</b></div>`}).join('');
+$('ufl').innerHTML=N.map(([n,v,c])=>`<li><i style="background:${c}"></i><span>${n}</span></li>`).join('');
 const RI=[[87,'funcionam 24 horas'],[86,'têm centro cirúrgico'],[61,'têm centro obstétrico'],[46,'têm unidade neonatal']],RC=2*Math.PI*70;
 $('rg').innerHTML=RI.map(([v,t],k)=>`<div class="ring"><div class="rw"><svg viewBox="0 0 170 170"><circle class="bg" cx="85" cy="85" r="70"/><circle class="fg" cx="85" cy="85" r="70" data-l="${v/100*RC}" style="--d:${k*150}ms"/></svg><div class="v">${v}%</div></div><p>${t}</p></div>`).join('');
 const PR=[['Sudeste',42.58],['Brasil',36.06],['Norte',27.52]];
 $('per').innerHTML='<div class="hd2">Leitos de UTI por 100 mil habitantes</div>'+PR.map(([n,v],k)=>`<div class="pr"><span>${n}</span><div class="tr"><div class="fl" style="width:${(v/42.58*100).toFixed(1)}%;--d:${k*150}ms"></div></div><b>${String(v).replace('.',',')}</b></div>`).join('');
 const fire=el=>{el.querySelectorAll('circle[data-l]').forEach(c=>{const L=+c.dataset.l,Cc=+c.getAttribute('r')*2*Math.PI;c.style.strokeDasharray=`${L} ${Cc}`})};
 const io2=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');fire(e.target);io2.unobserve(e.target)}},{threshold:.2});
-['dn','rb','rg','per'].forEach(id=>io2.observe(id==='dn'?$('dn').parentElement:$(id)));
+['dn','rb','uf','rg','per'].forEach(id=>io2.observe(id==='dn'?$('dn').parentElement:$(id)));
 document.querySelectorAll('.uti').forEach(x=>io2.observe(x));
 $('rg').querySelectorAll('.ring').forEach(r=>io2.observe(r));}
 const views=[...document.querySelectorAll('.view')].map(v=>v.dataset.view);
