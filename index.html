@@ -758,9 +758,9 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
   <div class="sec soft"><div class="w">
     <div class="split hd"><div><span class="tag">Proposta, sujeita a confirmação</span><h2>O que cada<br>cota entrega</h2></div><p>O que cada cota entrega, do vídeo na transmissão à marca na revista. Itens marcados como proposta ainda serão confirmados pela Firek.</p></div>
     <div class="mxw rv"><table class="mx"><thead><tr><th></th><th><small>R$</small>7 mil</th><th><small>R$</small>5 mil</th><th><small>R$</small>3 mil</th></tr></thead><tbody>
-      <tr><th>Vídeo de 1 minuto nas palestras ao vivo</th><td>Nos 5 dias</td><td>Em 2 dias</td><td>Em 1 dia</td></tr>
+      <tr><th>Vídeo de 1 minuto nas palestras ao vivo</th><td>Nos 5 dias</td><td>Em 3 dias</td><td>Em 1 dia</td></tr>
       <tr><th>Página de anúncio na Revista ISCI 2027</th><td>1 página</td><td>1 página</td><td>1 página</td></tr>
-      <tr><th>Agradecimento ao vivo pelo apresentador</th><td>Nos 5 dias<i>Proposta</i></td><td>Em 2 dias<i>Proposta</i></td><td>Em 1 dia<i>Proposta</i></td></tr>
+      <tr><th>Agradecimento ao vivo pelo apresentador</th><td>Nos 5 dias<i>Proposta</i></td><td>Em 3 dias<i>Proposta</i></td><td>Em 1 dia<i>Proposta</i></td></tr>
       <tr><th>Logo no site do ISCI 2027</th><td>Destaque<i>Proposta</i></td><td>Grade de patrocinadores<i>Proposta</i></td><td>Grade de patrocinadores<i>Proposta</i></td></tr>
       <tr><th>Logo na página de patrocinadores da revista</th><td>Sim<i>Proposta</i></td><td>Sim<i>Proposta</i></td><td>Sim<i>Proposta</i></td></tr>
       <tr><th>Menção nas redes sociais da Firek</th><td>3 publicações<i>Proposta</i></td><td>2 publicações<i>Proposta</i></td><td>1 publicação<i>Proposta</i></td></tr>
@@ -919,7 +919,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 const $=id=>document.getElementById(id);
 const fmt=n=>n.toLocaleString('pt-BR');
 
-const TI=[['7',5,'Vídeo de 1 minuto nos 5 dias'],['5',2,'Vídeo de 1 minuto em 2 dias'],['3',1,'Vídeo de 1 minuto em 1 dia']];
+const TI=[['7',5,'Vídeo de 1 minuto nos 5 dias'],['5',3,'Vídeo de 1 minuto em 3 dias'],['3',1,'Vídeo de 1 minuto em 1 dia']];
 const tiers=TI.map(([v,d,t])=>`<div class="tier"><div class="v"><small>R$</small>${v} mil</div><ul><li>${t}</li><li>1 página na revista</li></ul><div class="days" aria-label="${d} de 5 dias">${[1,2,3,4,5].map(i=>`<i class="${i<=d?'on':''}"></i>`).join('')}</div></div>`).join('');
 $('tiers').innerHTML=tiers;$('tiers2').innerHTML=tiers;
 
