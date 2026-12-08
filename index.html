@@ -549,7 +549,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
   </div></div>
 
   <div class="sec soft"><div class="w">
-    <div class="split" style="margin-bottom:clamp(48px,6vw,80px)"><h2>Cotas de<br>patrocínio</h2><p>Todas incluem vídeo nas palestras ao vivo e anúncio na Revista ISCI 2027. A cota principal tem exclusividade no segmento.</p></div>
+    <div class="split" style="margin-bottom:clamp(48px,6vw,80px)"><h2>Cotas de<br>patrocínio</h2><p>Todas incluem vídeo nas palestras ao vivo e uma página inteira na Revista ISCI 2027. A cota principal tem exclusividade no segmento.</p></div>
     <div class="tiers" id="tiers"></div>
     <div class="next" style="margin-top:48px"><a class="arrow" href="#patrocinio">Ver detalhes</a></div>
   </div></div>
@@ -762,9 +762,10 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
     <div class="split hd"><div><h2>O que cada<br>cota entrega</h2></div><p>Do vídeo na transmissão à marca na revista. A cota de R$ 7 mil é a principal, com exclusividade no segmento e um dia do evento com o nome da marca.</p></div>
     <div class="mxw rv"><table class="mx"><thead><tr><th></th><th><small>R$</small>7 mil<i class="tp">Cota principal</i></th><th><small>R$</small>5 mil</th><th><small>R$</small>3 mil</th></tr></thead><tbody>
       <tr><th>Vídeo de 1 minuto nas palestras ao vivo</th><td>Nos 5 dias</td><td>Em 3 dias</td><td>Em 1 dia</td></tr>
-      <tr><th>Anúncio na Revista ISCI 2027</th><td>Contracapa ou página dupla</td><td>Página inteira</td><td>Meia página</td></tr>
-      <tr><th>Publicações nas redes da Firek</th><td>Em todas as publicações</td><td>2 publicações</td><td>1 publicação</td></tr>
-      <tr><th>Marca no site, revista, certificados e convites</th><td>Em todos</td><td>Site e revista<i>Proposta</i></td><td>Site e revista<i>Proposta</i></td></tr>
+      <tr><th>Anúncio na Revista ISCI 2027</th><td>Contracapa ou página dupla</td><td>Página inteira, nas primeiras páginas</td><td>Página inteira</td></tr>
+      <tr><th>Publicações nas redes da Firek</th><td>Em todas as publicações</td><td>3 publicações</td><td>1 publicação</td></tr>
+      <tr><th>Marca no site, revista, certificados e convites</th><td>Em todos</td><td>Certificados e convites, mais site e revista<i>Site e revista: proposta</i></td><td>Site e revista<i>Proposta</i></td></tr>
+      <tr><th>Conteúdo técnico da empresa na revista</th><td>A confirmar</td><td>Sim<i>Case ou dica técnica</i></td><td>Não</td></tr>
       <tr><th>Exclusividade no segmento</th><td>Sim</td><td>Não</td><td>Não</td></tr>
       <tr><th>Um dia do evento com o nome da marca</th><td>Sim<i>"Dia apresentado por..."</i></td><td>Não</td><td>Não</td></tr>
       <tr><th>Fala ao vivo de 3 minutos</th><td>Sim</td><td>Não</td><td>Não</td></tr>
@@ -924,7 +925,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 const $=id=>document.getElementById(id);
 const fmt=n=>n.toLocaleString('pt-BR');
 
-const TI=[['7',5,['Vídeo de 1 minuto nos 5 dias','Contracapa ou página dupla na revista','Exclusividade no segmento','Um dia do evento com o nome da marca','Fala ao vivo de 3 minutos','Marca em todos os materiais e publicações'],'Cota principal'],['5',3,['Vídeo de 1 minuto em 3 dias','Página inteira na revista','2 publicações nas redes'],''],['3',1,['Vídeo de 1 minuto em 1 dia','Meia página na revista','1 publicação nas redes'],'']];
+const TI=[['7',5,['Vídeo de 1 minuto nos 5 dias','Contracapa ou página dupla na revista','Exclusividade no segmento','Um dia do evento com o nome da marca','Fala ao vivo de 3 minutos','Marca em todos os materiais e publicações'],'Cota principal'],['5',3,['Vídeo de 1 minuto em 3 dias','Página inteira nas primeiras páginas da revista','Conteúdo técnico da empresa na revista','Marca nos certificados e convites','3 publicações nas redes'],''],['3',1,['Vídeo de 1 minuto em 1 dia','Página inteira na revista','1 publicação nas redes'],'']];
 const tiers=TI.map(([v,d,L,tg])=>`<div class="tier${tg?' main':''}">${tg?`<span class="tp">${tg}</span>`:''}<div class="v"><small>R$</small>${v} mil</div><ul>${L.map(x=>`<li>${x}</li>`).join('')}</ul><div class="days" aria-label="${d} de 5 dias">${[1,2,3,4,5].map(i=>`<i class="${i<=d?'on':''}"></i>`).join('')}</div></div>`).join('');
 $('tiers').innerHTML=tiers;$('tiers2').innerHTML=tiers;
 
