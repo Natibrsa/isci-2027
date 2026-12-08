@@ -256,6 +256,23 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
 .inc em.k{color:var(--wine)}
 .inc a{display:inline-block;margin-top:6px;font-size:13.5px;color:var(--mut)}
 @media(max-width:860px){.inc li{grid-template-columns:minmax(0,1fr);gap:8px}}
+.brx{margin-top:clamp(36px,4vw,52px);padding:28px 32px;background:#fff;border-left:4px solid var(--wine)}
+.sec:not(.soft) .brx{background:var(--soft)}
+.brx p{font-size:17px;max-width:70ch}.brx p+p,.brx .bst+ul+p{margin-top:12px}
+.bst{display:flex;height:30px;gap:2px;margin:20px 0 14px}.bst i{display:block}.bst em{font-style:normal;color:#fff;font-size:13px;line-height:30px;padding-left:8px}
+.ag{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2.25fr);gap:20px 48px;padding:40px 0;border-top:1px solid var(--hd)}
+.ag>div:first-child b{display:block;font:300 15px var(--disp);color:var(--blue);margin-bottom:10px}
+.ag h3{font:300 clamp(26px,2.6vw,36px)/1.1 var(--disp);letter-spacing:-.03em;color:var(--hd)}
+.ag>div:first-child p{color:var(--mut);margin-top:12px;font-size:16px}
+.agc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.agc>div{background:var(--bg);padding:22px 24px 24px;display:flex;flex-direction:column}
+.sec.soft .agc>div{background:#fff}
+.agc span{font:400 14px var(--disp);color:var(--blue)}
+.agc h4{font-size:18px;color:var(--hd);margin:6px 0 0;line-height:1.3}
+.agc p{font-size:15.5px;margin-top:8px;color:var(--ink);flex:1}
+.agc dl{margin:16px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;font-size:13.5px}
+.agc dt{color:var(--mut)}.agc dd{margin:0;color:var(--hd);font-weight:500}
+@media(max-width:860px){.ag{grid-template-columns:minmax(0,1fr)}.agc{grid-template-columns:minmax(0,1fr)}.brx{padding:22px 20px}}
 .tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--hd)}
 .tl li{padding:24px 24px 0 0}
 .tl li+li{border-left:1px solid var(--line);padding-left:24px}
@@ -553,7 +570,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
     <div class="nums">
       <div><b>49</b><span>notícias em 2023</span></div>
       <div><b>309.606</b><span>leitos SUS a proteger</span></div>
-      <div><b>~1.100</b><span>incêndios/ano nos EUA</span></div>
+      <div><b>11</b><span>incêndios graves em hospitais brasileiros desde 2021, em 8 estados</span></div>
     </div>
   </div></div>
   <div class="sec dark pano"><div class="w">
@@ -661,6 +678,10 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
     <div class="split hd"><div><div class="ix">04 · Estados Unidos</div><h2>Como<br>começa</h2></div><p>A maioria dos incêndios em hospitais nasce longe do leito: na cozinha.</p></div>
     <div class="stack" id="c3"></div>
     <p class="small" style="margin-top:20px">Causas de incêndios em hospitais, média 2012 a 2014. USFA/FEMA.</p>
+    <div class="brx rv"><div class="ix">E no Brasil?</div><p>Não existe estatística oficial de causas. Nos 11 casos recentes listados nesta página, a origem apontada pelas reportagens foi:</p>
+      <div class="bst"><i style="flex:6;background:var(--hd)"><em>6</em></i><i style="flex:1;background:#4f87a6"><em>1</em></i><i style="flex:4;background:#a9c2d2"><em>4</em></i></div>
+      <ul class="lgd row3"><li><i style="background:var(--hd)"></i><span>Ar-condicionado, refrigeração ou equipamento elétrico</span></li><li><i style="background:#4f87a6"></i><span>Incêndio em imóvel vizinho</span></li><li><i style="background:#a9c2d2"></i><span>Causa não divulgada</span></li></ul>
+      <p class="small">Informações preliminares das fontes, sujeitas a perícia. Por isso o ISCI 2027 propõe um registro padronizado.</p></div>
   </div></div>
 
   <div class="sec dark"><div class="w chart2">
@@ -672,6 +693,7 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
     <div class="split hd"><div><div class="ix">06 · Estados Unidos</div><h2>Quando<br>acontece</h2></div><p>60% dos alarmes soam entre 8h e 18h, quando o hospital está mais cheio.</p></div>
     <div class="hrs" id="c5" role="img" aria-label="Distribuição dos incêndios por hora do alarme, pico entre meio-dia e 13h"></div>
     <p class="small" style="margin-top:20px">Percentual de incêndios por hora do alarme. USFA/FEMA, 2012 a 2014.</p>
+    <div class="brx rv"><div class="ix">E no Brasil?</div><p><b>4 dos 11 casos recentes</b> aconteceram à noite ou de madrugada, no plantão noturno: Santarém, João Pessoa, Florianópolis e Fortaleza. Outros 5 foram durante o dia e em 2 o horário não está confirmado nas fontes citadas.</p><p class="small">Horários conforme as reportagens citadas na lista de incêndios recentes.</p></div>
   </div></div>
 
   <div class="sec"><div class="w">
@@ -697,8 +719,8 @@ footer nav a{text-decoration:none;font-size:15px;min-height:44px;display:inline-
     </div>
   </div></div>
 <div class="sec soft"><div class="w">
-    <div class="split" style="margin-bottom:clamp(40px,5vw,64px)"><h2>20 artigos</h2><p>Cada artigo entrega uma ferramenta de uso real. Títulos de trabalho, sujeitos à banca.</p></div>
-    <ol class="arts" id="arts"></ol>
+    <div class="split" style="margin-bottom:clamp(40px,5vw,64px)"><h2>20 artigos,<br>20 ferramentas</h2><p>Cada artigo resolve um problema real do hospital e entrega uma ferramenta pronta para usar, como um checklist ou um fluxograma. São cinco frentes, da gestão ao atendimento que não pode parar. Títulos de trabalho, sujeitos à banca.</p></div>
+    <div class="ag rv"><div><b>Frente 1</b><h3>Gestão e risco</h3><p>Quem responde por quê, onde está o perigo e como saber se a prevenção funciona.</p></div><div class="agc"><div><span>Artigo 01</span><h4>Governança do Hospital Seguro</h4><p>Define quem decide e quem responde por cada medida de segurança.</p><dl><dt>Entrega</dt><dd>Matriz de responsabilidades</dd><dt>Para</dt><dd>Diretoria e gestores</dd></dl></div><div><span>Artigo 02</span><h4>Diagnóstico de risco por setor</h4><p>Mostra onde o fogo é mais provável e onde causaria mais dano.</p><dl><dt>Entrega</dt><dd>Matriz de risco</dd><dt>Para</dt><dd>Engenharia e segurança</dd></dl></div><div><span>Artigo 19</span><h4>Investigação e quase ocorrências</h4><p>Transforma cada princípio de incêndio em lição registrada, sem caça a culpados.</p><dl><dt>Entrega</dt><dd>Roteiro RIO</dd><dt>Para</dt><dd>Segurança e qualidade</dd></dl></div><div><span>Artigo 20</span><h4>Auditoria e indicadores</h4><p>Mede se as medidas funcionam na prática, não só no papel.</p><dl><dt>Entrega</dt><dd>Painel de eficácia</dd><dt>Para</dt><dd>Diretoria e auditoria</dd></dl></div></div></div><div class="ag rv"><div><b>Frente 2</b><h3>Evitar que o fogo comece</h3><p>As fontes de incêndio típicas de um hospital e como controlá-las.</p></div><div class="agc"><div><span>Artigo 03</span><h4>Fontes de ignição e prevenção</h4><p>Encontra o que pode iniciar um incêndio: instalação elétrica, calor e oxigênio.</p><dl><dt>Entrega</dt><dd>Roteiro de inspeção</dd><dt>Para</dt><dd>Manutenção</dd></dl></div><div><span>Artigo 04</span><h4>Obras e trabalho a quente</h4><p>Controla solda, corte e reformas feitos com o hospital funcionando.</p><dl><dt>Entrega</dt><dd>Permissão de trabalho</dd><dt>Para</dt><dd>Engenharia e terceirizados</dd></dl></div><div><span>Artigo 08</span><h4>Gases medicinais e utilidades</h4><p>Ensina a fechar oxigênio e utilidades sem deixar pacientes sem suporte.</p><dl><dt>Entrega</dt><dd>Fluxograma de isolamento</dd><dt>Para</dt><dd>Manutenção e enfermagem</dd></dl></div><div><span>Artigo 09</span><h4>Energia, geradores e baterias</h4><p>Garante energia para os equipamentos que mantêm pacientes vivos.</p><dl><dt>Entrega</dt><dd>Matriz de energia crítica</dd><dt>Para</dt><dd>Engenharia clínica</dd></dl></div></div></div><div class="ag rv"><div><b>Frente 3</b><h3>Proteger o prédio</h3><p>Os sistemas que seguram o fogo e a fumaça e avisam as pessoas a tempo.</p></div><div class="agc"><div><span>Artigo 05</span><h4>Compartimentação e fumaça</h4><p>Mantém fogo e fumaça presos no setor onde começaram.</p><dl><dt>Entrega</dt><dd>Verificação de barreiras e portas</dd><dt>Para</dt><dd>Engenharia e arquitetura</dd></dl></div><div><span>Artigo 06</span><h4>Detecção, alarme e comunicação</h4><p>Faz o alarme chegar a quem precisa agir, em todos os turnos.</p><dl><dt>Entrega</dt><dd>Protocolo por turno</dd><dt>Para</dt><dd>Equipes de plantão</dd></dl></div><div><span>Artigo 07</span><h4>Sistemas de combate</h4><p>Confere se hidrantes, chuveiros automáticos e extintores funcionam de verdade.</p><dl><dt>Entrega</dt><dd>Ficha de inspeção funcional</dd><dt>Para</dt><dd>Manutenção e brigada</dd></dl></div></div></div><div class="ag rv"><div><b>Frente 4</b><h3>Proteger os pacientes</h3><p>Como tirar do perigo quem não consegue sair sozinho.</p></div><div class="agc"><div><span>Artigo 10</span><h4>Centro cirúrgico e anestesia</h4><p>O que fazer se o fogo começar durante uma cirurgia.</p><dl><dt>Entrega</dt><dd>Cartão de ação em sala</dd><dt>Para</dt><dd>Cirurgiões e anestesistas</dd></dl></div><div><span>Artigo 11</span><h4>UTI e pacientes críticos</h4><p>Como mover quem depende de aparelhos para viver.</p><dl><dt>Entrega</dt><dd>Plano de transferência assistida</dd><dt>Para</dt><dd>Equipes de UTI</dd></dl></div><div><span>Artigo 12</span><h4>Enfermarias, pediatria e neonatologia</h4><p>Prepara cada ala para proteger adultos, crianças e recém-nascidos.</p><dl><dt>Entrega</dt><dd>Quadro de preparação</dd><dt>Para</dt><dd>Enfermagem</dd></dl></div><div><span>Artigo 13</span><h4>Evacuação progressiva</h4><p>Leva pacientes para a área segura ao lado antes de pensar em sair do prédio.</p><dl><dt>Entrega</dt><dd>Fluxograma de movimentação</dd><dt>Para</dt><dd>Todas as equipes</dd></dl></div><div><span>Artigo 14</span><h4>Pacientes dependentes</h4><p>Identifica quem não sai sozinho e quanta ajuda cada um precisa.</p><dl><dt>Entrega</dt><dd>Perfil de dependência</dd><dt>Para</dt><dd>Enfermagem</dd></dl></div></div></div><div class="ag rv"><div><b>Frente 5</b><h3>Responder e continuar atendendo</h3><p>Comando na emergência, treino e o atendimento que não pode parar.</p></div><div class="agc"><div><span>Artigo 15</span><h4>Comando e integração externa</h4><p>Organiza quem comanda e como o hospital fala com os bombeiros.</p><dl><dt>Entrega</dt><dd>Cartão de comando</dd><dt>Para</dt><dd>Direção e brigada</dd></dl></div><div><span>Artigo 16</span><h4>Treinamento e exercícios</h4><p>Simulados realistas, inclusive à noite e com equipe reduzida.</p><dl><dt>Entrega</dt><dd>Roteiro de simulado</dd><dt>Para</dt><dd>Todas as equipes</dd></dl></div><div><span>Artigo 17</span><h4>Continuidade assistencial</h4><p>Mantém o atendimento enquanto parte do prédio está fora de uso.</p><dl><dt>Entrega</dt><dd>Plano de continuidade</dd><dt>Para</dt><dd>Direção</dd></dl></div><div><span>Artigo 18</span><h4>Rede de retaguarda</h4><p>Define para onde vão os pacientes se for preciso transferir.</p><dl><dt>Entrega</dt><dd>Protocolo de transferência</dd><dt>Para</dt><dd>Regulação e direção</dd></dl></div></div></div>
     <p class="small" style="margin-top:28px">Banca editorial e autores em formação. Especialistas que queiram propor um artigo podem <a href="#contato">falar com a Firek</a>.</p>
   </div></div>
   <div class="sec"><div class="w">
@@ -904,7 +926,6 @@ const ED=[[2023,'Proteção Passiva Contra Incêndio','Riscos, proteção passiv
 $('fed').innerHTML=ED.map(([y,t])=>`<li><b>${y}</b><div>${t}</div></li>`).join('');
 $('eds').innerHTML=ED.map(([y,t,d],i)=>`<li class="${y===2027?'now':''}"><span class="ed">Edição ${i+1}</span><b>${y}</b><h3>${t}</h3><p>${d}</p></li>`).join('');
 const A=[['Governança do Hospital Seguro','Matriz de responsabilidades'],['Diagnóstico de risco por setor','Matriz de risco'],['Fontes de ignição e prevenção','Roteiro de inspeção'],['Obras e trabalho a quente','Permissão de trabalho'],['Compartimentação e fumaça','Verificação de barreiras e portas'],['Detecção, alarme e comunicação','Protocolo por turno'],['Sistemas de combate','Ficha de inspeção funcional'],['Gases medicinais e utilidades','Fluxograma de isolamento'],['Energia, geradores e baterias','Matriz de energia crítica'],['Centro cirúrgico e anestesia','Cartão de ação em sala'],['UTI e pacientes críticos','Plano de transferência assistida'],['Enfermarias, pediatria e neonatologia','Quadro de preparação'],['Evacuação progressiva','Fluxograma de movimentação'],['Pacientes dependentes','Perfil de dependência'],['Comando e integração externa','Cartão de comando'],['Treinamento e exercícios','Roteiro de simulado'],['Continuidade assistencial','Plano de continuidade'],['Rede de retaguarda','Protocolo de transferência'],['Investigação e quase ocorrências','Roteiro RIO'],['Auditoria e indicadores','Painel de eficácia']];
-$('arts').innerHTML=A.map(([t,f])=>`<li><div>${t}<small>${f}</small></div></li>`).join('');
 $('phases').innerHTML=[['Constituição editorial','Jan e Fev'],['Levantamento técnico e chamada de autores','Mar e Abr'],['Protótipos das ferramentas','Mai e Jun'],['Redação e bancas','Jun a Ago'],['Piloto em hospital','Set e Out'],['Palestras e publicação','Nov e Dez']].map(([t,m],i)=>`<div><b>Fase ${i+1}</b>${t}<i>${m}</i></div>`).join('');
 
 $('c1').innerHTML=[['2020',28],['2021',30],['2022',42],['2023',49]].map(([l,v])=>`<div><b>${v}</b><i style="height:${(v/49*100).toFixed(1)}%"></i><span>${l}</span></div>`).join('');
